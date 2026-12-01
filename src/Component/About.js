@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-// test practice
+// test practic
 export default function About() {
 
 const [myStyle, setmyStyle] = useState({
